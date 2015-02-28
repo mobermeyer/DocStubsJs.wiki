@@ -2,7 +2,7 @@
 
 DocStubsJs is an extension for Visual Studio that auto-generates documentation comment stubs for JavaScript and TypeScript. Both JSDoc and VSDoc comment styles are supported.
 
-##Changelog
+##Release History
 
 **Rev 2.0.4**
 
