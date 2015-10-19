@@ -6,6 +6,7 @@ DocStubsJs is an extension for Visual Studio that auto-generates documentation c
 
 **Rev 2.1.1**
 
+* Added {type} tag to JSDoc comments.
 * Fixed asterisk spacing issues for new lines on JSDoc comments.
 
 **Rev 2.1.0**
