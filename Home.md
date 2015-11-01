@@ -4,6 +4,9 @@ DocStubsJs is an extension for Visual Studio that auto-generates documentation c
 
 ##Release History
 
+**Rev 2.1.4**
+* Fixed a bug generating comments when function brackets were placed on a new line
+
 **Rev 2.1.3**
 * Fixed stub generation for typescript functions that specified lambda expressions as parameter types
 * Place cursor at beginning of summary when creating a document stub
